@@ -1,0 +1,30 @@
+
+
+.form-control {
+    width: 350px;
+}
+
+.img-kategori{
+    width: 50px;
+}
+
+.img-kategori:hover {
+    transform: scale(1.2);
+}
+
+.row-container{
+    background-color: rgb(62, 155, 216);
+    margin:0px
+}
+
+.card:hover {
+    border: 5px solid #0205032d;
+}
+
+.row-product {
+    background-color: rgb(225, 223, 223);
+    margin: 0;
+    padding: 5px;
+    padding-top: 16px;
+}
+

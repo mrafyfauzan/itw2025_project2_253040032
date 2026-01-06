@@ -1,0 +1,36 @@
+
+
+.form-control {
+    width: 350px;
+}
+
+.img-kategori{
+    width: 50px;
+}
+
+.img-kategori:hover {
+    transform: scale(1.2);
+}
+
+.row-container{
+    background-color: rgb(150, 16, 16);
+    margin:0px;
+    border-radius: 5px;
+}
+
+.judul-kategori{
+    border-radius: 5px;
+}
+
+.card:hover {
+    border: 5px solid #0205032d;
+}
+
+
+
+
+
+
+
+
+
